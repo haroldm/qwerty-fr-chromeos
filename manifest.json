@@ -1,0 +1,19 @@
+{
+  "name": "QWERTY-fr Layout",
+  "version": "1.0",
+  "description": "Provide a 'French (QWERTY-fr)' layout for ChromeOS devices. It is a subset of the QWERTY-fr layout available at https://qwerty-fr.org",
+  "manifest_version": 3,
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["input", "storage"],
+  "input_components": [
+    {
+      "name": "French (QWERTY-fr)",
+      "type": "ime",
+      "id": "qwerty_fr",
+      "language": "fr",
+      "layouts": ["us(intl)"]
+    }
+  ]
+}
